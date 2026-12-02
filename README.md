@@ -1,6 +1,6 @@
 # Instituto Social MotoPane
 
-Site institucional estático do Instituto Social MotoPane / Associação Cultural Moto Pane.
+Site institucional estático do Instituto Social MotoPane / Instituto Cultural Moto Pane.
 
 ## Publicação
 
